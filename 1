@@ -1,0 +1,43 @@
+#include <stdio.h>
+
+int main()
+{
+  int n1,n2,resultado;
+  char nom;
+  
+  
+  printf("informe um valor ");
+  scanf("%d", &n1);
+    printf("informe um valor ");
+  scanf("%d", &n2);
+  printf("informe sua operaçao: ");
+  scanf(" %c", &nom);
+  
+  switch(nom){
+      case '+':
+      resultado= n1+n2;
+      printf("%d\n",resultado);
+      break;
+       case '-':
+      resultado=n1-n2;
+      printf("%d\n",resultado);
+      break;
+       case '*':
+      resultado=n1*n2;
+      printf("%d\n",resultado);  
+      break;
+      case '/':
+      resultado= n1/n2;
+      printf("%d\n",resultado);
+      break;
+      case '%':
+      resultado= n1 % n2;
+      printf("%d\n",resultado);
+      break;
+      default:
+      printf("error");
+      
+  }
+
+    return 0;
+}
